@@ -291,6 +291,13 @@
   @media (max-width:960px){.figure-1{width:100%!important;margin:0!important}.figure-1 figcaption{padding-left:0}}
   @media (max-width:767px){.doc-hero{max-width:100%!important}}
   @media print{.figure-1{width:100%!important;max-width:4.6in!important;margin:0!important}.figure-1 figcaption{padding-left:0}.doc-hero img{max-height:2.6in!important}}
+  /* alignment + size pass */
+  .split{align-items:center!important}
+  .phase:first-of-type .split,.split.dres{grid-template-columns:.85fr 1.15fr!important}
+  .doc-hero{max-width:100%!important}
+  .doc-hero img{width:100%!important;height:auto!important}
+  @media (max-width:767px){.split.dres{grid-template-columns:1fr!important}}
+  @media print{.doc-hero img{max-height:2.4in!important;width:auto!important}}
 </style>
 </head>
 <body>
@@ -319,7 +326,7 @@
   </section>
 
   <section class="phase">
-    <div class="split">
+    <div class="split dres">
       <div class="split-text">
         <h2 class="phase-head">Phase I</h2>
         <p class="venue"><b>Paul Dresher Studio, Oakland (October 2023)</b></p>
@@ -327,7 +334,7 @@
         <p>Wearing the headsets, the audience saw everything at once: the live performer, the physical stage, the avatars, and the digital objects, all in the same space.</p>
       </div>
       <figure class="split-media">
-        <img src="dresher-2023-audience.jpg" alt="A blue-lit stage seen from behind the audience: four people seated in wooden chairs wear mixed-reality headsets, watching a live performer in a long coat and yellow skirt among an easel with a painted portrait, a small table and a record player." loading="lazy">
+        <img src="dresher-2023-crop.jpg" alt="A blue-lit stage seen from behind the audience: four people seated in wooden chairs wear mixed-reality headsets, watching a live performer in a long coat and yellow skirt among an easel with a painted portrait, a small table and a record player." loading="lazy">
         <figcaption class="doc-cap">Paul Dresher, 2023</figcaption>
       </figure>
     </div>
@@ -350,7 +357,7 @@
       </div>
     </div>
       <figure class="doc-hero">
-        <img src="barnard-extra-3.jpg" alt="View through the headset on a dim stage: a live performer kneels on the floor near an easel and stool while two seated avatars sit in chairs beside her and a frame-rate readout in the corner." loading="lazy">
+        <img src="headset-wide.jpg" alt="View through the headset on a dim stage: a live performer kneels on the floor near an easel and stool while two seated avatars sit in chairs beside her." loading="lazy">
         <figcaption class="doc-cap">Headset View</figcaption>
       </figure>
     <div class="doc-grid">
