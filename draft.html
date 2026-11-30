@@ -199,6 +199,7 @@
     .split{grid-template-columns:1fr 1fr!important;gap:20px}
     .cards{grid-template-columns:1fr 1fr!important;gap:20px;margin:16px 0}
     .doc-grid{grid-template-columns:repeat(3,1fr)!important;gap:10px}
+    .doc-hero img{max-height:4in;width:auto}
     .split-media img,.split-media .poster-print{max-height:2.6in}
     .split-media video,.doc-grid video{display:none}
     .doc-grid .poster-print{display:block!important;width:100%;aspect-ratio:1/1;object-fit:cover}
@@ -223,7 +224,9 @@
   .split-media{flex-direction:column;align-items:flex-start;justify-content:flex-start}
   .split-media img,.split-media video{max-height:440px}
   .phase-head{color:var(--violet);margin-bottom:10px}
-  .split + .doc-grid{margin-top:28px}
+  .split + .doc-grid,.split + .doc-hero{margin-top:28px}
+  .doc-hero{margin:28px 0 16px}
+  .doc-hero img{width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto}
   .doc-grid{gap:16px}
   .doc-cap{font:400 12.5px/1.4 var(--sans);color:var(--muted);margin-top:6px}
   footer{margin-top:16px}
@@ -292,51 +295,22 @@
         <p>Every avatar is created and embodied by a real actor. At Barnard, that choice made a clear difference. The avatars carried more emotional resonance because a living performer was behind each one.</p>
       </div>
     </div>
+      <figure class="doc-hero">
+        <img src="barnard-extra-3.jpg" alt="View through the headset on a dim stage: a live performer kneels on the floor near an easel and stool while two seated avatars sit in chairs beside her and a frame-rate readout in the corner." loading="lazy">
+        <figcaption class="doc-cap">[Caption: headset view with avatars]</figcaption>
+      </figure>
     <div class="doc-grid">
-      <figure class="pos-hand">
-        <video src="one-of-these-people.mp4" poster="one-of-these-people-poster.jpg" width="584" height="508" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Mixed-reality capture from Barnard, 2025: a large digital hand reaches down into the frame above a live performer at her easel, under the title 'One of these people is not human'."></video>
-        <img class="poster-print" src="one-of-these-people-poster.jpg" alt="Mixed-reality capture: a large violet digital hand reaches down above a live performer at her easel, under the title 'One of these people is not human'.">
-        <figcaption class="doc-cap">[Caption: avatar hand clip]</figcaption>
-      </figure>
-      <figure class="pos-violet">
-        <img src="barnard-performance.jpg" alt="A performer in a mixed-reality headset sits on a stool between an easel and a small table, lit in violet and red on an otherwise dark stage." loading="lazy">
-        <figcaption class="doc-cap">[Caption: violet stage]</figcaption>
-      </figure>
-      <figure class="pos-performer">
-        <img src="barnard-performer.jpg" alt="A performer in a headset swings open a patterned coat in a soft pink spotlight next to a coat rack." loading="lazy">
-        <figcaption class="doc-cap">[Caption: performer in headset]</figcaption>
-      </figure>
-      <figure class="pos-audience">
-        <img src="barnard-audience.jpg" alt="Several people in mixed-reality headsets, some seated and one behind a video camera, in a white studio." loading="lazy">
-        <figcaption class="doc-cap">[Caption: audience in headsets]</figcaption>
-      </figure>
       <figure class="pos-stage">
         <img src="barnard-stage-management.jpg" alt="Two people at desks covered in scripts, a tablet and computer monitors, in front of a wall of Movement Lab posters." loading="lazy">
         <figcaption class="doc-cap">[Caption: stage management]</figcaption>
-      </figure>
-      <figure class="pos-rehearsal">
-        <img src="barnard-rehearsal.jpg" alt="A rehearsal studio: one person puts on a headset while another works at a laptop on a bench and a third prepares a phone." loading="lazy">
-        <figcaption class="doc-cap">[Caption: rehearsal]</figcaption>
-      </figure>
-      <figure class="pos-x1">
-        <img src="barnard-extra-1.jpg" alt="Two performers face each other across a studio floor, one seated by a camera on a tripod and one gesturing as she speaks, with speakers and black curtains behind them." loading="lazy">
-        <figcaption class="doc-cap">[Caption: two performers with camera]</figcaption>
       </figure>
       <figure class="pos-x2">
         <img src="barnard-extra-2.jpg" alt="A person seated in a white studio wears a headset and raises both hands in front of them, beside a standing desk with a laptop." loading="lazy">
         <figcaption class="doc-cap">[Caption: seated performer in headset]</figcaption>
       </figure>
-      <figure class="pos-x3">
-        <img src="barnard-extra-3.jpg" alt="View through the headset on a dim stage: a live performer kneels on the floor near an easel and stool while two seated avatars sit in chairs beside her, with the word HARVESTING floating in red text and a frame-rate readout in the corner." loading="lazy">
-        <figcaption class="doc-cap">[Caption: headset view with avatars]</figcaption>
-      </figure>
       <figure class="pos-x4">
         <img src="barnard-extra-4.jpg" alt="Two people on a softly lit stage: a performer in a headset and patterned robe holds a script while another person beside her points and gestures, directing." loading="lazy">
         <figcaption class="doc-cap">[Caption: directing a performer in headset]</figcaption>
-      </figure>
-      <figure class="pos-x5">
-        <img src="barnard-extra-5.jpg" alt="A performer holding a script faces a second performer wearing a headset, who stands in a circular spotlight beside a coat rack." loading="lazy">
-        <figcaption class="doc-cap">[Caption: two performers in spotlight]</figcaption>
       </figure>
     </div>
   </section>
