@@ -161,6 +161,46 @@
     .masonry video{display:none}
     .masonry .poster-print{display:block!important}
   }
+
+  /* A: phase layout */
+  .workshops-intro{padding:40px 0 8px}
+  .workshops-intro p{font-size:16px;line-height:1.5;max-width:68ch;margin:0}
+  .phase{padding:36px 0 44px;border-bottom:1px solid var(--rule)}
+  .phase:last-of-type{border-bottom:0}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .split-text p{font-size:16px;line-height:1.5;margin:0 0 14px;max-width:60ch}
+  .split-text b,.card b{font-weight:600}
+  .phase-head{font:600 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin:0 0 12px}
+  .split-media{margin:0;display:flex;justify-content:center}
+  .split-media img,.split-media video{width:auto;max-width:100%;max-height:560px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:44px 0 40px}
+  .card{border-top:2px solid var(--violet);padding-top:14px}
+  .card-ember{border-color:var(--ember)}
+  .card p{font-size:16px;line-height:1.5;margin:0}
+  .doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .doc-grid figure{margin:0}
+  .doc-grid img,.doc-grid video{width:100%;aspect-ratio:1/1;object-fit:cover;max-height:none}
+  .pos-hand video{object-position:60% 40%}
+  .pos-violet img{object-position:50% 60%}
+  .pos-performer img{object-position:50% 35%}
+  .pos-stage img{object-position:55% 60%}
+  .pos-rehearsal img{object-position:70% 55%}
+  @media (max-width:767px){
+    .split,.cards{grid-template-columns:1fr;gap:24px}
+    .phase .split:has(> .split-media:first-child) .split-media{order:0}
+    .doc-grid{grid-template-columns:1fr 1fr;gap:12px}
+    .split-media img,.split-media video{max-height:480px}
+  }
+  @media print{
+    .split{grid-template-columns:1fr 1fr!important;gap:20px}
+    .cards{grid-template-columns:1fr 1fr!important;gap:20px;margin:16px 0}
+    .doc-grid{grid-template-columns:repeat(3,1fr)!important;gap:10px}
+    .split-media img,.split-media .poster-print{max-height:2.6in}
+    .split-media video,.doc-grid video{display:none}
+    .doc-grid .poster-print{display:block!important;width:100%;aspect-ratio:1/1;object-fit:cover}
+    .phase{padding:14px 0}
+    .split-text p,.card p,.workshops-intro p{font-size:9.5pt}
+  }
 </style>
 </head>
 <body>
@@ -186,64 +226,63 @@
   </section>
 
 
-  <section class="workshop-intro body-text">
-      <p>I've had two key development workshops exploring live, in-theater performance in mixed reality (XR), where human actors and three-dimensional digital avatar-actors share the stage, speaking, moving, and responding to one another in real time.</p>
-      <ol class="workshops">
-        <li><span class="num">I</span><p><b>Paul Dresher Studio, Oakland (October 2023).</b> A focused technical workshop on integrating a live actor with digital avatars.</p></li>
-      </ol>
+  <section class="workshops-intro">
+    <p>I've had two key development workshops exploring live, in-theater performance in mixed reality (XR), where human actors and three-dimensional digital avatar-actors share the stage, speaking, moving, and responding to one another in real time.</p>
   </section>
 
-  <section class="dresher-block">
-    <figure class="dresher-photo">
-      <img src="dresher-2023.jpg" alt="A performer in a yellow skirt stands center stage among empty wooden chairs, a record player and a small table, with black-and-white footage projected on the wall behind her." loading="lazy">
-    </figure>
-    <div class="dresher-text">
-      <p><b>Paul Dresher Studio, 2023.</b> A live performer on a physical set, staged for an audience seated in headsets.</p>
-      <p><b>A seated audience</b> in headsets could see the live performer and the physical stage together with avatars and digital objects.</p>
+  <section class="phase">
+    <div class="split">
+      <div class="split-text">
+        <h2 class="phase-head">Phase I</h2>
+        <p><b>Paul Dresher Studio, Oakland (October 2023).</b> A focused technical workshop on integrating a live actor with digital avatars.</p>
+        <p><b>Paul Dresher Studio, 2023.</b> A live performer on a physical set, staged for an audience seated in headsets.</p>
+        <p><b>A seated audience</b> in headsets could see the live performer and the physical stage together with avatars and digital objects.</p>
+      </div>
+      <figure class="split-media">
+        <img src="dresher-2023.jpg" alt="A performer in a yellow skirt stands center stage among empty wooden chairs, a record player and a small table, with black-and-white footage projected on the wall behind her." loading="lazy">
+      </figure>
     </div>
   </section>
 
-  <section class="barnard-group">
+  <section class="phase">
     <h2 class="group-label">Barnard Movement Lab Residency, 2025</h2>
-    <ol class="workshops body-text">
-        <li value="2"><span class="num">II</span><p><b>Barnard Movement Lab, New York (Spring 2025).</b> This residency built and tested a controller for managing the digital avatars and environments during performance. It gave me the chance to test live XR cueing, spatial audio, motion capture, and the timing between human and virtual performers.</p></li>
-    </ol>
-    <div class="group-text">
-      <p><b>An XR controller that allows the stage manager to call and cue the digital world.</b> It cues set pieces in and out, and it directs your avatars: their entrances, movement, speech, and what they do in the quiet moments.</p>
-      <p><b>Human performers behind the avatars.</b> Every avatar is created and embodied by a real actor. The Barnard residency showed that this gives the avatar performances more emotional resonance.</p>
-    </div>
-    <div class="lens-block">
-      <figure class="lens-clip">
+    <div class="split">
+      <figure class="split-media">
         <video src="avatar-appears.mp4" poster="avatar-appears-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Footage filmed through a headset lens from the audience seats: two seated audience members watch a live performer on stage, and then an avatar appears in the room."></video>
         <img class="poster-print" src="avatar-appears-poster.jpg" alt="View through a headset lens from the audience seats: two audience members in front of a live performer on stage.">
       </figure>
-      <div class="lens-text">
+      <div class="split-text">
+        <h2 class="phase-head">Phase II</h2>
+        <p><b>Barnard Movement Lab, New York (Spring 2025).</b> This residency built and tested a controller for managing the digital avatars and environments during performance. It gave me the chance to test live XR cueing, spatial audio, motion capture, and the timing between human and virtual performers.</p>
         <p><b>Through the lens (0:13).</b> Filmed through a headset from the audience's seats: the live performer and physical stage, then the avatar appears in the room.</p>
       </div>
     </div>
-    <div class="masonry">
-      <figure>
+    <div class="cards">
+      <div class="card card-violet"><p><b>An XR controller that allows the stage manager to call and cue the digital world.</b> It cues set pieces in and out, and it directs the avatars: their entrances, movement, speech, and what they do in the quiet moments.</p></div>
+      <div class="card card-ember"><p><b>Human performers behind the avatars.</b> Every avatar is created and embodied by a real actor. The Barnard residency showed that this gives the avatar performances more emotional resonance.</p></div>
+    </div>
+    <div class="doc-grid">
+      <figure class="pos-hand">
         <video src="one-of-these-people.mp4" poster="one-of-these-people-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Mixed-reality capture from Barnard, 2025: a large digital hand reaches down into the frame above a live performer at her easel, under the title 'One of these people is not human'."></video>
         <img class="poster-print" src="one-of-these-people-poster.jpg" alt="Mixed-reality capture: a large violet digital hand reaches down above a live performer at her easel, under the title 'One of these people is not human'.">
       </figure>
-      <figure>
+      <figure class="pos-violet">
         <img src="barnard-performance.jpg" alt="A performer in a mixed-reality headset sits on a stool between an easel and a small table, lit in violet and red on an otherwise dark stage." loading="lazy">
       </figure>
-      <figure>
+      <figure class="pos-performer">
         <img src="barnard-performer.jpg" alt="A performer in a headset swings open a patterned coat in a soft pink spotlight next to a coat rack." loading="lazy">
       </figure>
-      <figure>
+      <figure class="pos-audience">
         <img src="barnard-audience.jpg" alt="Several people in mixed-reality headsets, some seated and one behind a video camera, in a white studio." loading="lazy">
       </figure>
-      <figure>
+      <figure class="pos-stage">
         <img src="barnard-stage-management.jpg" alt="Two people at desks covered in scripts, a tablet and computer monitors, in front of a wall of Movement Lab posters." loading="lazy">
       </figure>
-      <figure>
+      <figure class="pos-rehearsal">
         <img src="barnard-rehearsal.jpg" alt="A rehearsal studio: one person puts on a headset while another works at a laptop on a bench and a third prepares a phone." loading="lazy">
       </figure>
     </div>
   </section>
-
 
   <footer>
     <!-- CREDITS: add collaborators, developers and photo credits here -->
