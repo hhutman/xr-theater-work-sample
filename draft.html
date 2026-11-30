@@ -227,6 +227,9 @@
   footer{margin-top:16px}
   @media (max-width:767px){.figure-1{max-width:100%}}
   @media print{.figure-1{max-width:4.2in}.doc-cap{font-size:7.5pt}}
+  .split-media video.lens-video{display:block;height:440px;width:auto;max-width:100%;aspect-ratio:652/1048;object-fit:contain;background:#000}
+  @media (max-width:767px){.split-media video.lens-video{height:auto;width:100%;max-height:none}}
+  @media print{.split-media video.lens-video{display:none}}
 </style>
 </head>
 <body>
@@ -274,7 +277,7 @@
   <section class="phase">
     <div class="split">
       <figure class="split-media">
-        <video src="avatar-appears.mp4" poster="avatar-appears-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Footage filmed through a headset lens from the audience seats: two seated audience members watch a live performer on stage, and then an avatar appears in the room."></video>
+        <video class="lens-video" src="avatar-appears.mp4" poster="avatar-appears-poster.jpg" width="652" height="1048" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Footage filmed through a headset lens from the audience seats: two seated audience members watch a live performer on stage, and then an avatar appears in the room."></video>
         <img class="poster-print" src="avatar-appears-poster.jpg" alt="View through a headset lens from the audience seats: two audience members in front of a live performer on stage.">
         <figcaption class="doc-cap">[Caption: Through the lens clip]</figcaption>
       </figure>
@@ -289,7 +292,7 @@
     </div>
     <div class="doc-grid">
       <figure class="pos-hand">
-        <video src="one-of-these-people.mp4" poster="one-of-these-people-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Mixed-reality capture from Barnard, 2025: a large digital hand reaches down into the frame above a live performer at her easel, under the title 'One of these people is not human'."></video>
+        <video src="one-of-these-people.mp4" poster="one-of-these-people-poster.jpg" width="584" height="508" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Mixed-reality capture from Barnard, 2025: a large digital hand reaches down into the frame above a live performer at her easel, under the title 'One of these people is not human'."></video>
         <img class="poster-print" src="one-of-these-people-poster.jpg" alt="Mixed-reality capture: a large violet digital hand reaches down above a live performer at her easel, under the title 'One of these people is not human'.">
         <figcaption class="doc-cap">[Caption: avatar hand clip]</figcaption>
       </figure>
@@ -322,5 +325,18 @@
   </footer>
 
 </main>
+<script>
+/* Start each silent looping clip when it is on screen; some browsers skip autoplay. */
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video[autoplay]'));
+  vids.forEach(function(v){v.muted=true;v.setAttribute('muted','');v.playsInline=true;});
+  function tryPlay(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)tryPlay(e.target);});},{threshold:0.2});
+    vids.forEach(function(v){io.observe(v);});
+  } else vids.forEach(tryPlay);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)vids.forEach(tryPlay);});
+})();
+</script>
 </body>
 </html>
