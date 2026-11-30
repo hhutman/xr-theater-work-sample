@@ -203,6 +203,30 @@
     .phase{padding:14px 0}
     .split-text p,.card p,.workshops-intro p{font-size:9.5pt}
   }
+
+  /* documentation pass */
+  :root{--rule:#e6e3ea}
+  img,video{border-radius:0!important}
+  .hero{padding:32px 0 24px}
+  .figure-1{max-width:620px;margin:0 0 20px}
+  .figure-1 img{width:100%;height:auto}
+  .fig-label{margin-top:8px;font-size:11px}
+  .statement{padding:24px 0 8px;border-bottom:0}
+  .statement p,.statement p.lead{font:400 16px/1.55 var(--sans)!important;max-width:68ch;margin:0 0 12px}
+  .workshops-intro{padding:4px 0 8px}
+  .phase{padding:24px 0 28px;border-bottom:1px solid var(--rule)}
+  .phase:last-of-type{border-bottom:0}
+  .split{gap:32px;align-items:start}
+  .split-text p{margin-bottom:12px}
+  .split-media{flex-direction:column;align-items:flex-start;justify-content:flex-start}
+  .split-media img,.split-media video{max-height:440px}
+  .phase-head{color:var(--violet);margin-bottom:10px}
+  .split + .doc-grid{margin-top:28px}
+  .doc-grid{gap:16px}
+  .doc-cap{font:400 12.5px/1.4 var(--sans);color:var(--muted);margin-top:6px}
+  footer{margin-top:16px}
+  @media (max-width:767px){.figure-1{max-width:100%}}
+  @media print{.figure-1{max-width:4.2in}.doc-cap{font-size:7.5pt}}
 </style>
 </head>
 <body>
@@ -242,6 +266,7 @@
       </div>
       <figure class="split-media">
         <img src="dresher-2023.jpg" alt="A performer in a yellow skirt stands center stage among empty wooden chairs, a record player and a small table, with black-and-white footage projected on the wall behind her." loading="lazy">
+        <figcaption class="doc-cap">[Caption: Paul Dresher stage, 2023]</figcaption>
       </figure>
     </div>
   </section>
@@ -251,6 +276,7 @@
       <figure class="split-media">
         <video src="avatar-appears.mp4" poster="avatar-appears-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Footage filmed through a headset lens from the audience seats: two seated audience members watch a live performer on stage, and then an avatar appears in the room."></video>
         <img class="poster-print" src="avatar-appears-poster.jpg" alt="View through a headset lens from the audience seats: two audience members in front of a live performer on stage.">
+        <figcaption class="doc-cap">[Caption: Through the lens clip]</figcaption>
       </figure>
       <div class="split-text">
         <h2 class="phase-head">Phase II</h2>
@@ -265,21 +291,27 @@
       <figure class="pos-hand">
         <video src="one-of-these-people.mp4" poster="one-of-these-people-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Mixed-reality capture from Barnard, 2025: a large digital hand reaches down into the frame above a live performer at her easel, under the title 'One of these people is not human'."></video>
         <img class="poster-print" src="one-of-these-people-poster.jpg" alt="Mixed-reality capture: a large violet digital hand reaches down above a live performer at her easel, under the title 'One of these people is not human'.">
+        <figcaption class="doc-cap">[Caption: avatar hand clip]</figcaption>
       </figure>
       <figure class="pos-violet">
         <img src="barnard-performance.jpg" alt="A performer in a mixed-reality headset sits on a stool between an easel and a small table, lit in violet and red on an otherwise dark stage." loading="lazy">
+        <figcaption class="doc-cap">[Caption: violet stage]</figcaption>
       </figure>
       <figure class="pos-performer">
         <img src="barnard-performer.jpg" alt="A performer in a headset swings open a patterned coat in a soft pink spotlight next to a coat rack." loading="lazy">
+        <figcaption class="doc-cap">[Caption: performer in headset]</figcaption>
       </figure>
       <figure class="pos-audience">
         <img src="barnard-audience.jpg" alt="Several people in mixed-reality headsets, some seated and one behind a video camera, in a white studio." loading="lazy">
+        <figcaption class="doc-cap">[Caption: audience in headsets]</figcaption>
       </figure>
       <figure class="pos-stage">
         <img src="barnard-stage-management.jpg" alt="Two people at desks covered in scripts, a tablet and computer monitors, in front of a wall of Movement Lab posters." loading="lazy">
+        <figcaption class="doc-cap">[Caption: stage management]</figcaption>
       </figure>
       <figure class="pos-rehearsal">
         <img src="barnard-rehearsal.jpg" alt="A rehearsal studio: one person puts on a headset while another works at a laptop on a bench and a third prepares a phone." loading="lazy">
+        <figcaption class="doc-cap">[Caption: rehearsal]</figcaption>
       </figure>
     </div>
   </section>
